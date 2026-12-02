@@ -1,0 +1,14 @@
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\bin\Debug\net10.0\SistemaEstacionamento.exe
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\bin\Debug\net10.0\SistemaEstacionamento.deps.json
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\bin\Debug\net10.0\SistemaEstacionamento.runtimeconfig.json
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\bin\Debug\net10.0\SistemaEstacionamento.dll
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\bin\Debug\net10.0\SistemaEstacionamento.pdb
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\SistemaEstacionamento.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\SistemaEstacionamento.AssemblyInfoInputs.cache
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\SistemaEstacionamento.AssemblyInfo.cs
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\SistemaEstacionamento.csproj.CoreCompileInputs.cache
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\SistemaEstacionamento.dll
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\refint\SistemaEstacionamento.dll
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\SistemaEstacionamento.pdb
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\SistemaEstacionamento.genruntimeconfig.cache
+C:\Users\mathe\Desktop\uc8\uc08-sp2-atividade3\SistemaEstacionamento\obj\Debug\net10.0\ref\SistemaEstacionamento.dll
